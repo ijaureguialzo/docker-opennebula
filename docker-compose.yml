@@ -8,6 +8,7 @@ services:
     hostname: workspace
     environment:
       - TF_VAR_SSH_PUBLIC_KEY=${SSH_PUBLIC_KEY}
+      - ANSIBLE_PIPELINING=True
     env_file:
       - ./.env
     volumes:
